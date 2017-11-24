@@ -45,3 +45,4 @@
 由于workflow包含各种批量的操作，因此创建workflow时一定要谨慎使用`numbers`
 
 ## 动图
+![gif](http://owsjc7iz3.bkt.clouddn.com/ezgif.com-optimize.gif)
