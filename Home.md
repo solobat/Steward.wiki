@@ -6,6 +6,7 @@ Steward / Browser Alfred - 帮助中心
 
 - [新手入门](https://github.com/solobat/Steward/wiki/入门指南)
 - [常见问题](https://github.com/solobat/Steward/wiki/faq)
+- [Workflow使用](https://github.com/solobat/Steward/wiki/workflow)
 
 其它
 ---
