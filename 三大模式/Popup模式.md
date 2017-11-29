@@ -5,3 +5,9 @@
 
 ### 功能
 > 可以使用所有`browser`插件
+
+### 特点
+> 不依赖任何标签页而直接使用
+
+### 示图
+<img src="https://i.imgur.com/Cw1HmjO.jpg" width="500" />
