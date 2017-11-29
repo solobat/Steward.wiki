@@ -12,3 +12,4 @@
 > 有来自`bing.com`的壁纸，屏幕下方左右两侧分别为`save` 与 `refresh`按钮
 
 ### 图示
+![Imgur](https://i.imgur.com/qw06fJD.png)
