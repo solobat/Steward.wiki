@@ -12,7 +12,7 @@ Steward / Browser Alfred - 帮助中心
 其它
 ---
 
-- 推荐本人的另一款chrome扩展[单词小卡片](https://chrome.google.com/webstore/detail/oegblnjiajbfeegijlnblepdodmnddbk)，除了单独使用，还能通过Steward快捷操作
+- 推荐本人的另一款 Chrome 扩展[单词小卡片](https://chrome.google.com/webstore/detail/oegblnjiajbfeegijlnblepdodmnddbk)，除了单独使用，还能通过 Steward 快捷操作
 - 以及与单词小卡片同名的微信小程序
 
 联络方式
@@ -20,7 +20,7 @@ Steward / Browser Alfred - 帮助中心
 
 - [邮件](solopea@gmail.com)
 
-- [Telegram频道](https://t.me/chromesteward)，进频道后可加`Group`参考讨论、反馈
+- [Telegram频道](https://t.me/chromesteward)，进频道后可加 `Group` 参考讨论、反馈
 - [微博](http://weibo.com/soloooo)
 - 提交问题到 [Github](https://github.com/solobat/Steward/issues/new)
 - 提交问题到 [Webstore](https://chrome.google.com/webstore/detail/dnkhdiodfglfckibnfcjbgddcgjgkacd/support)

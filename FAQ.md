@@ -35,4 +35,4 @@
 
 授权服务
 ---
-关于 授权服务 的FAQ，请 [访问这里](https://github.com/solobat/Steward/wiki/%E6%8E%88%E6%9D%83%E6%9C%8D%E5%8A%A1)
+关于 授权服务 的 FAQ，请 [访问这里](https://github.com/solobat/Steward/wiki/%E6%8E%88%E6%9D%83%E6%9C%8D%E5%8A%A1)
